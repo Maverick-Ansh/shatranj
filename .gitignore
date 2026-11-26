@@ -1,0 +1,7 @@
+node_modules/
+www/
+android/app/release/
+*.jks
+*.keystore
+keystore.properties
+shots/

@@ -1,0 +1,12 @@
+{
+  "appId": "io.github.maverickansh.shatranj",
+  "appName": "Shatranj",
+  "webDir": "www",
+  "backgroundColor": "#12100e",
+  "android": {
+    "backgroundColor": "#12100e",
+    "allowMixedContent": false,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

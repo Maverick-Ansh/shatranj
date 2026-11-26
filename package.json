@@ -1,0 +1,25 @@
+{
+  "name": "shatranj",
+  "version": "1.0.0",
+  "description": "Shatranj: a chess trainer from first moves to grandmaster thinking",
+  "scripts": {
+    "test": "node test/games.test.mjs && node test/content.test.mjs",
+    "vendor": "node scripts/vendor.mjs",
+    "build:www": "node scripts/build-www.mjs",
+    "android:sync": "node scripts/vendor.mjs && node scripts/build-www.mjs && npx cap sync android"
+  },
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
+    "puppeteer-core": "^25.19.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "chess.js": "^1.4.0",
+    "chessground": "^9.2.1",
+    "stockfish": "^19.0.1"
+  },
+  "private": true
+}
